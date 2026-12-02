@@ -3742,5 +3742,61 @@
     "before": "no_signal",
     "after": "unknown",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "launceston-running-festival",
+    "name": "Launceston Running Festival",
+    "before": "conflicting_signals",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "oxford-half-marathon",
+    "name": "Oxford Half Marathon",
+    "before": "no_signal",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "copenhagen-marathon",
+    "name": "Copenhagen Marathon",
+    "before": "possible_closed",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "amazing-thailand-marathon",
+    "name": "Amazing Thailand Marathon Bangkok",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "hanoi-heritage-marathon",
+    "name": "Standard Chartered Hanoi Marathon Heritage Race",
+    "before": "unknown",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "golden-ultra",
+    "name": "Golden Ultra",
+    "before": "possible_open",
+    "after": "conflicting_signals",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-02T16:49:03+00:00",
+    "id": "uppsala-marathon",
+    "name": "Uppsala Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
   }
 ]

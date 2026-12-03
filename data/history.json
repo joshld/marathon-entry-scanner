@@ -3798,5 +3798,13 @@
     "before": "unknown",
     "after": "no_signal",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-03T21:00:24+00:00",
+    "id": "amazing-thailand-marathon",
+    "name": "Amazing Thailand Marathon Bangkok",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
   }
 ]

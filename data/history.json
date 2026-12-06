@@ -3838,5 +3838,13 @@
     "before": "possible_closed",
     "after": "possible_open",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-06T02:21:15+00:00",
+    "id": "mudgee-running-festival",
+    "name": "Mudgee Running Festival",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
   }
 ]

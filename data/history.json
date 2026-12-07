@@ -3846,5 +3846,29 @@
     "before": "no_signal",
     "after": "possible_open",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-07T02:34:21+00:00",
+    "id": "ballarat-marathon",
+    "name": "Ballarat Marathon",
+    "before": "possible_open",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-07T02:34:21+00:00",
+    "id": "sendai-international-half-marathon",
+    "name": "Sendai International Half Marathon",
+    "before": "possible_open",
+    "after": "conflicting_signals",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-07T02:34:21+00:00",
+    "id": "twin-cities-marathon",
+    "name": "Twin Cities Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
   }
 ]

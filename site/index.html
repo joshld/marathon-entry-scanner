@@ -295,6 +295,8 @@ a:hover { color: #ffcf9c; }
   <details class="distance-filter" id="distance-filter"><summary id="distance-summary">All distances</summary><div class="distance-menu" id="distance-options"></div></details>
   <details class="distance-filter" id="type-filter"><summary id="type-summary">All entry types</summary><div class="distance-menu" id="type-options"></div></details>
   <details class="distance-filter" id="status-filter"><summary id="status-summary">All statuses</summary><div class="distance-menu" id="status-options"></div></details>
+  <details class="distance-filter" id="registration-filter"><summary id="registration-summary">All registration windows</summary><div class="distance-menu" id="registration-options"></div></details>
+  <select id="race-sort" aria-label="Sort races"><option value="race">Sort: race date</option><option value="opening">Sort: next registration opening</option></select>
 </div>
 <div class="date-toolbar" id="date-toolbar" role="group" aria-label="Race date range">
   <label>Race from <input type="date" id="date-from" aria-label="Earliest race date"></label>
@@ -553,6 +555,33 @@ function brisbaneDay(){
   const v = Object.fromEntries(parts.filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));
   return v.year+"-"+v.month+"-"+v.day;
 }
+// Registration window helpers: only published dates and confirmed open status.
+const registrationWindows=[
+  ["open","Open now"],["opens7","Opening within 7 days"],["opens30","Opening within 30 days"],
+  ["opens90","Opening within 90 days"],["closes7","Closing within 7 days"],
+  ["closes30","Closing within 30 days"],["awaiting","Awaiting opening date"]
+];
+function registrationWindowFacts(r,today){
+  const publishedDate=value=>r.date_source&&/^\d{4}-\d{2}-\d{2}$/.test(value||"")?value:null;
+  const start=publishedDate(r.entry_open_date),end=publishedDate(r.entry_close_date);
+  const activeRace=!(r.race_end_date||r.race_date)||(r.race_end_date||r.race_date)>=today;
+  const closed=["confirmed_closed","window_ended"].includes(r.status)||Boolean(r.entry_close_date&&r.entry_close_date<today);
+  const open=activeRace&&!closed&&r.status==="confirmed_open"&&(!r.entry_open_date||r.entry_open_date<=today);
+  const next=activeRace&&!closed&&!open&&start&&start>=today?start:null;
+  const daysUntil=value=>value?(Date.parse(value+"T00:00:00Z")-Date.parse(today+"T00:00:00Z"))/86400000:Infinity;
+  return {open,next,openingDays:daysUntil(next),closingDays:open?daysUntil(end):Infinity,
+    awaiting:activeRace&&!closed&&!open&&!start&&!["possible_closed","conflicting_signals"].includes(r.status)};
+}
+function matchesRegistrationWindow(r,selected,today){
+  if(selected.length===registrationWindows.length)return true;
+  const f=registrationWindowFacts(r,today);
+  return selected.some(key=>key==="open"?f.open:key==="awaiting"?f.awaiting:
+    key.startsWith("opens")?f.openingDays<=Number(key.slice(5)):
+    key.startsWith("closes")?f.closingDays>=0&&f.closingDays<=Number(key.slice(6)):false);
+}
+function compareRegistrationOpening(a,b,today){
+  return (registrationWindowFacts(a,today).next||"9999-99-99").localeCompare(registrationWindowFacts(b,today).next||"9999-99-99");
+}
 function verifiedOpenCandidates(items,today){
   return items.filter(r=>
     r.status==="confirmed_open" &&
@@ -693,15 +722,16 @@ function chosen(id){return [...document.querySelectorAll('input[name="'+id+'"]:c
 function updateSummary(id){
   const all=document.querySelectorAll('input[name="'+id+'"]').length;
   const selected=chosen(id);
-  const titles={country:"countries",distance:"distances",type:"entry types",status:"statuses"};
+  const titles={country:"countries",distance:"distances",type:"entry types",status:"statuses",registration:"registration windows"};
   const title=titles[id];
-  const label=id==="country"?locationSummary():selected.length===all?"All "+title:selected.length===0?"No "+title:selected.length===1?(id==="distance"?selected[0]:id==="status"?(statuses.find(x=>x[0]===selected[0])||[])[1]||selected[0]:(entryTypes.find(x=>x[0]===selected[0])||[])[1]||selected[0]):selected.length+" "+title;
+  const label=id==="country"?locationSummary():selected.length===all?"All "+title:selected.length===0?"No "+title:selected.length===1?(id==="distance"?selected[0]:id==="status"?(statuses.find(x=>x[0]===selected[0])||[])[1]||selected[0]:((id==="registration"?registrationWindows:entryTypes).find(x=>x[0]===selected[0])||[])[1]||selected[0]):selected.length+" "+title;
   $(id+"-summary").textContent=label;
 }
 function render(){
-  ["country","distance","type","status"].forEach(updateSummary);
+  ["country","distance","type","status","registration"].forEach(updateSummary);
   const q=$("q").value.toLowerCase();
   const countries=chosen("country"),distances=chosen("distance"),types=chosen("type"),statusesSelected=chosen("status");
+  const registrationSelected=chosen("registration"),today=brisbaneDay(),sort=$("race-sort").value;
   const from=$("date-from").value,to=$("date-to").value;
   const includeUndated=$("include-undated").checked;
   if(from&&to&&from>to&&!selectedRaceId){$("result-count").textContent="Start date must be before end date";$("races").innerHTML="";return}
@@ -712,6 +742,7 @@ function render(){
     if(!(r.name+" "+r.city).toLowerCase().includes(q))return false;
     if(!countries.includes(r.country)||!safeArr(r.distance).some(d=>distances.includes(d)))return false;
     if(!typeGroups(r).some(t=>types.includes(t))||!statusesSelected.includes(r.status))return false;
+    if(!matchesRegistrationWindow(r,registrationSelected,today))return false;
     const raceDate=r.race_date||null; // only verified dates qualify for range searches
     const lastRaceDate=r.race_end_date||raceDate;
     if(from||to){
@@ -721,13 +752,14 @@ function render(){
     }
     return true;
   }).sort((a,b)=>Number(b.id===selectedRaceId)-Number(a.id===selectedRaceId)||
+    (sort==="opening"?compareRegistrationOpening(a,b,today):0)||
     String(a.race_date||"9999-99-99").localeCompare(String(b.race_date||"9999-99-99"))||a.name.localeCompare(b.name));
   $("selected-race-bar").hidden=!selectedRaceId;
   if(selectedRaceId){
     const selected=races.find(r=>r.id===selectedRaceId);
     $("selected-race-text").textContent=selected?"Showing selected race: "+selected.name:"";
   }
-  $("result-count").textContent="Showing "+matches.length+" of "+races.length+" races"+((from||to)?" · Filtered by confirmed race dates":"");
+  $("result-count").textContent="Showing "+matches.length+" of "+races.length+" races"+((from||to)?" · Filtered by confirmed race dates":"")+(registrationSelected.length!==registrationWindows.length?" · Filtered by registration timing":"");
   $("races").innerHTML=matches.map(r=>`<article class="race" id="race-${esc(encodeURIComponent(r.id))}" data-race-id="${esc(r.id)}" tabindex="-1"><span class="tag ${esc(r.status)}">${esc(labels[r.status]||r.status)}</span><h2>${esc(r.name)}</h2><div class="meta">${esc(r.city)}, ${esc(r.country)} · ${esc(safeArr(r.distance).join(" + "))}</div><div class="meta">Entry: ${esc(r.entry_type)}</div>${r.ultra_distances_km?.length?'<div class="meta">Ultra distances: '+esc(r.ultra_distances_km.join(", "))+" km</div>":""}${datePanel(r)}${r.race_date_note?'<div class="date-note">'+esc(r.race_date_note)+"</div>":""}${detailsPanel(r)}<div class="meta">${r.evidence?'Detected text: '+esc(r.evidence):r.error?'Scan issue: '+esc(r.error):'No clear evidence detected'}</div><a href="${esc(r.registration_url||r.official_url)}" rel="noopener noreferrer" target="_blank">Check official entry website ↗</a></article>`).join("")||'<p class="empty">No races match these filters. Try selecting more categories or including unconfirmed race dates.</p>';
 }
 /* Guaranteed in-page notification navigation. Pins the target card into results
@@ -774,6 +806,7 @@ window.addEventListener("hashchange",revealRaceFromHash);
 buildFilter("distance",[["Marathon","Marathon"],["Half marathon","Half marathon"],["Ultra","Ultra"]]);
 buildFilter("type",entryTypes);
 buildFilter("status",statuses);
+buildFilter("registration",registrationWindows);
 (async()=>{
 try {
   const r=await fetch("./data/races.json?"+Date.now());

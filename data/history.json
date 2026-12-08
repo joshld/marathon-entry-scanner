@@ -3870,5 +3870,37 @@
     "before": "no_signal",
     "after": "unknown",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T07:07:24+00:00",
+    "id": "ballarat-marathon",
+    "name": "Ballarat Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T07:07:24+00:00",
+    "id": "guzzler",
+    "name": "The Guzzler Ultra",
+    "before": "possible_open",
+    "after": "conflicting_signals",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T07:07:24+00:00",
+    "id": "twin-cities-marathon",
+    "name": "Twin Cities Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T07:07:24+00:00",
+    "id": "sundown-marathon",
+    "name": "Sundown Marathon Singapore",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
   }
 ]

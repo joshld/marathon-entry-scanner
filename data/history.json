@@ -3902,5 +3902,21 @@
     "before": "possible_open",
     "after": "unknown",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T08:33:10+00:00",
+    "id": "sunshine-coast",
+    "name": "Sunshine Coast Marathon",
+    "before": "possible_open",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-08T08:33:10+00:00",
+    "id": "sundown-marathon",
+    "name": "Sundown Marathon Singapore",
+    "before": "unknown",
+    "after": "possible_open",
+    "dates_changed": false
   }
 ]

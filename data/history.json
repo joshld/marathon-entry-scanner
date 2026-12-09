@@ -3918,5 +3918,21 @@
     "before": "unknown",
     "after": "possible_open",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-09T05:50:10+00:00",
+    "id": "lake-biwa-marathon",
+    "name": "Lake Biwa Marathon",
+    "before": "no_signal",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-09T05:50:10+00:00",
+    "id": "cape-town-marathon",
+    "name": "Sanlam Cape Town Marathon",
+    "before": "conflicting_signals",
+    "after": "unknown",
+    "dates_changed": false
   }
 ]

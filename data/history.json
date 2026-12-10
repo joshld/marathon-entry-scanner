@@ -3934,5 +3934,21 @@
     "before": "conflicting_signals",
     "after": "unknown",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-10T09:42:19+00:00",
+    "id": "rio-de-janeiro-marathon",
+    "name": "Rio de Janeiro Marathon (Maratona do Rio)",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-10T09:42:19+00:00",
+    "id": "cape-town-marathon",
+    "name": "Sanlam Cape Town Marathon",
+    "before": "unknown",
+    "after": "conflicting_signals",
+    "dates_changed": false
   }
 ]

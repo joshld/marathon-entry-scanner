@@ -3950,5 +3950,13 @@
     "before": "unknown",
     "after": "conflicting_signals",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-11T10:55:04+00:00",
+    "id": "amsterdam-marathon",
+    "name": "Amsterdam Marathon",
+    "before": "conflicting_signals",
+    "after": "no_signal",
+    "dates_changed": false
   }
 ]

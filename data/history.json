@@ -3958,5 +3958,21 @@
     "before": "conflicting_signals",
     "after": "no_signal",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-12T11:10:19+00:00",
+    "id": "brooklyn-half-marathon",
+    "name": "Brooklyn Half Marathon",
+    "before": "conflicting_signals",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-12T11:10:19+00:00",
+    "id": "amazing-thailand-marathon",
+    "name": "Amazing Thailand Marathon Bangkok",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
   }
 ]

@@ -3974,5 +3974,21 @@
     "before": "no_signal",
     "after": "unknown",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-13T09:07:39+00:00",
+    "id": "guzzler",
+    "name": "The Guzzler Ultra",
+    "before": "conflicting_signals",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-13T09:07:39+00:00",
+    "id": "amazing-thailand-marathon",
+    "name": "Amazing Thailand Marathon Bangkok",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
   }
 ]

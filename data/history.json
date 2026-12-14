@@ -3990,5 +3990,13 @@
     "before": "unknown",
     "after": "no_signal",
     "dates_changed": false
+  },
+  {
+    "at": "2026-12-14T09:31:10+00:00",
+    "id": "athens-authentic-marathon",
+    "name": "Athens Authentic Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
   }
 ]

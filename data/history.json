@@ -1,53 +1,5 @@
 [
   {
-    "at": "2026-10-15T03:27:28+00:00",
-    "id": "gold-coast",
-    "name": "Gold Coast Marathon",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:27:28+00:00",
-    "id": "brisbane",
-    "name": "Brisbane Marathon Festival",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:27:28+00:00",
-    "id": "sunshine-coast",
-    "name": "Sunshine Coast Marathon",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:27:28+00:00",
-    "id": "melbourne",
-    "name": "Melbourne Marathon Festival",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:27:28+00:00",
-    "id": "rotorua",
-    "name": "Rotorua Marathon",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "orange-running-festival",
-    "name": "Orange Running Festival",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
     "at": "2026-10-15T03:34:23+00:00",
     "id": "kumamoto-castle-marathon",
     "name": "Kumamoto Castle Marathon",
@@ -3995,6 +3947,54 @@
     "at": "2026-12-14T09:31:10+00:00",
     "id": "athens-authentic-marathon",
     "name": "Athens Authentic Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "sendai-international-half-marathon",
+    "name": "Sendai International Half Marathon",
+    "before": "conflicting_signals",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "honolulu-marathon",
+    "name": "Honolulu Marathon",
+    "before": "possible_closed",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "athens-authentic-marathon",
+    "name": "Athens Authentic Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "copenhagen-half-marathon",
+    "name": "Copenhagen Half Marathon",
+    "before": "no_signal",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "rio-de-janeiro-marathon",
+    "name": "Rio de Janeiro Marathon (Maratona do Rio)",
+    "before": "unknown",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-15T15:26:37+00:00",
+    "id": "nairobi-marathon",
+    "name": "Standard Chartered Nairobi Marathon",
     "before": "no_signal",
     "after": "unknown",
     "dates_changed": false

@@ -1,93 +1,5 @@
 [
   {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "kumamoto-castle-marathon",
-    "name": "Kumamoto Castle Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "sendai-international-half-marathon",
-    "name": "Sendai International Half Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "beppu-oita-mainichi-marathon",
-    "name": "Beppu-Oita Mainichi Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "okinawa-marathon",
-    "name": "Okinawa Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:34:23+00:00",
-    "id": "naha-marathon",
-    "name": "Naha Marathon",
-    "before": "possible_closed",
-    "after": "conflicting_signals",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T03:46:51+00:00",
-    "id": "sydney-marathon",
-    "name": "Sydney Marathon",
-    "before": "no_signal",
-    "after": "confirmed_open",
-    "dates_changed": true
-  },
-  {
-    "at": "2026-10-15T03:46:51+00:00",
-    "id": "brisbane",
-    "name": "Brisbane Marathon Festival",
-    "before": "no_signal",
-    "after": "confirmed_open",
-    "dates_changed": true
-  },
-  {
-    "at": "2026-10-15T03:59:04+00:00",
-    "id": "orange-running-festival",
-    "name": "Orange Running Festival",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:04:29+00:00",
-    "id": "orange-running-festival",
-    "name": "Orange Running Festival",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "gold-coast",
-    "name": "Gold Coast Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": true
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "sunshine-coast",
-    "name": "Sunshine Coast Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
     "at": "2026-10-15T04:17:39+00:00",
     "id": "melbourne",
     "name": "Melbourne Marathon Festival",
@@ -3996,6 +3908,94 @@
     "id": "nairobi-marathon",
     "name": "Standard Chartered Nairobi Marathon",
     "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "uta",
+    "name": "Ultra-Trail Australia by UTMB",
+    "before": "conflicting_signals",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "utmb-mont-blanc",
+    "name": "UTMB Mont-Blanc",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "ccc-by-utmb",
+    "name": "CCC by UTMB",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "lavaredo-ultra-trail",
+    "name": "Lavaredo Ultra Trail",
+    "before": "conflicting_signals",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "hanoi-heritage-marathon",
+    "name": "Standard Chartered Hanoi Marathon Heritage Race",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "calgary-marathon",
+    "name": "Beneva Calgary Marathon",
+    "before": "possible_closed",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "uppsala-marathon",
+    "name": "Uppsala Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "kullamannen-utmb",
+    "name": "Kullamannen by UTMB",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "cape-town-marathon",
+    "name": "Sanlam Cape Town Marathon",
+    "before": "conflicting_signals",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "nairobi-marathon",
+    "name": "Standard Chartered Nairobi Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-16T09:30:21+00:00",
+    "id": "ultra-trail-kosciuszko",
+    "name": "Ultra-Trail Kosciuszko by UTMB",
+    "before": "conflicting_signals",
     "after": "unknown",
     "dates_changed": false
   }

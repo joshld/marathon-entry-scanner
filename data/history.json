@@ -1,38 +1,6 @@
 [
   {
     "at": "2026-10-15T04:17:39+00:00",
-    "id": "townsville-running-festival",
-    "name": "Townsville Running Festival",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "hokkaido-marathon",
-    "name": "Hokkaido Marathon",
-    "before": "no_signal",
-    "after": "possible_closed",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "lake-biwa-marathon",
-    "name": "Lake Biwa Marathon",
-    "before": "no_signal",
-    "after": "possible_closed",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "auckland-marathon",
-    "name": "Auckland Marathon",
-    "before": "no_signal",
-    "after": "conflicting_signals",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
     "id": "christchurch-marathon",
     "name": "Christchurch Marathon",
     "before": "no_signal",
@@ -3997,6 +3965,38 @@
     "name": "Ultra-Trail Kosciuszko by UTMB",
     "before": "unknown",
     "after": "conflicting_signals",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-18T00:37:41+00:00",
+    "id": "dublin-marathon",
+    "name": "Dublin Marathon",
+    "before": "possible_open",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-18T00:37:41+00:00",
+    "id": "big-sur-international-marathon",
+    "name": "Big Sur International Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-18T00:37:41+00:00",
+    "id": "california-international-marathon",
+    "name": "California International Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-18T00:37:41+00:00",
+    "id": "calgary-marathon",
+    "name": "Beneva Calgary Marathon",
+    "before": "possible_closed",
+    "after": "unknown",
     "dates_changed": false
   }
 ]

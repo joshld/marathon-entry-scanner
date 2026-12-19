@@ -1,46 +1,6 @@
 [
   {
     "at": "2026-10-15T04:17:39+00:00",
-    "id": "christchurch-marathon",
-    "name": "Christchurch Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "queenstown-marathon",
-    "name": "Queenstown Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "hawke-s-bay-marathon",
-    "name": "Hawke's Bay Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "taupo-marathon",
-    "name": "Taupo Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "berlin-marathon",
-    "name": "Berlin Marathon",
-    "before": "no_signal",
-    "after": "no_signal",
-    "dates_changed": true
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
     "id": "london-marathon",
     "name": "London Marathon",
     "before": "no_signal",
@@ -3997,6 +3957,46 @@
     "name": "Beneva Calgary Marathon",
     "before": "possible_closed",
     "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-19T00:31:33+00:00",
+    "id": "amsterdam-marathon",
+    "name": "Amsterdam Marathon",
+    "before": "no_signal",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-19T00:31:33+00:00",
+    "id": "dublin-marathon",
+    "name": "Dublin Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-19T00:31:33+00:00",
+    "id": "big-sur-international-marathon",
+    "name": "Big Sur International Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-19T00:31:33+00:00",
+    "id": "california-international-marathon",
+    "name": "California International Marathon",
+    "before": "unknown",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-19T00:31:33+00:00",
+    "id": "calgary-marathon",
+    "name": "Beneva Calgary Marathon",
+    "before": "unknown",
+    "after": "possible_closed",
     "dates_changed": false
   }
 ]

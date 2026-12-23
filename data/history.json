@@ -1,165 +1,5 @@
 [
   {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "seattle-marathon",
-    "name": "Seattle Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "utmb-mont-blanc",
-    "name": "UTMB Mont-Blanc",
-    "before": "no_signal",
-    "after": "possible_closed",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "ccc-by-utmb",
-    "name": "CCC by UTMB",
-    "before": "no_signal",
-    "after": "possible_closed",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "comrades-marathon",
-    "name": "Comrades Marathon",
-    "before": "no_signal",
-    "after": "possible_closed",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "lavaredo-ultra-trail",
-    "name": "Lavaredo Ultra Trail",
-    "before": "no_signal",
-    "after": "conflicting_signals",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "laguna-phuket-marathon",
-    "name": "Laguna Phuket Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "techcombank-ho-chi-minh-city-marathon",
-    "name": "Techcombank Ho Chi Minh City International Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "hcmc-marathon",
-    "name": "HCMC Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "hanoi-heritage-marathon",
-    "name": "Standard Chartered Hanoi Marathon Heritage Race",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "cebu-marathon",
-    "name": "Cebu Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:17:39+00:00",
-    "id": "sundown-marathon",
-    "name": "Sundown Marathon Singapore",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:19:59+00:00",
-    "id": "uta",
-    "name": "Ultra-Trail Australia by UTMB",
-    "before": "conflicting_signals",
-    "after": "conflicting_signals",
-    "dates_changed": true
-  },
-  {
-    "at": "2026-10-15T04:19:59+00:00",
-    "id": "big-sur-international-marathon",
-    "name": "Big Sur International Marathon",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:19:59+00:00",
-    "id": "california-international-marathon",
-    "name": "California International Marathon",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:20:40+00:00",
-    "id": "dublin-marathon",
-    "name": "Dublin Marathon",
-    "before": "no_signal",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:29:40+00:00",
-    "id": "hanoi-heritage-marathon",
-    "name": "Standard Chartered Hanoi Marathon Heritage Race",
-    "before": "possible_open",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:52:24+00:00",
-    "id": "hanoi-heritage-marathon",
-    "name": "Standard Chartered Hanoi Marathon Heritage Race",
-    "before": "unknown",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:53:10+00:00",
-    "id": "matsue-castle-marathon",
-    "name": "Matsue Castle Marathon",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:53:10+00:00",
-    "id": "nagano-marathon",
-    "name": "Nagano Marathon",
-    "before": "possible_closed",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T04:53:10+00:00",
-    "id": "niigata-city-marathon",
-    "name": "Niigata City Marathon",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
     "at": "2026-10-15T04:53:10+00:00",
     "id": "beppu-oita-mainichi-marathon",
     "name": "Beppu-Oita Mainichi Marathon",
@@ -3997,6 +3837,166 @@
     "name": "Javelina Jundred",
     "before": "no_signal",
     "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "wellington",
+    "name": "Wellington Marathon",
+    "before": "possible_closed",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "mudgee-running-festival",
+    "name": "Mudgee Running Festival",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "orange-running-festival",
+    "name": "Orange Running Festival",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "mackay-marina-run",
+    "name": "Mackay Marina Run",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "rotterdam-marathon",
+    "name": "Rotterdam Marathon",
+    "before": "possible_closed",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "barcelona-marathon",
+    "name": "Barcelona Marathon",
+    "before": "conflicting_signals",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "helsinki-city-marathon",
+    "name": "Helsinki City Marathon",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "dublin-marathon",
+    "name": "Dublin Marathon",
+    "before": "possible_open",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "transgrancanaria",
+    "name": "Transgrancanaria",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "hcmc-marathon",
+    "name": "HCMC Marathon",
+    "before": "possible_open",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "vancouver-marathon",
+    "name": "BMO Vancouver Marathon",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "ottawa-marathon-weekend",
+    "name": "Tamarack Ottawa Race Weekend",
+    "before": "possible_closed",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "calgary-marathon",
+    "name": "Beneva Calgary Marathon",
+    "before": "possible_closed",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "edmonton-marathon",
+    "name": "Edmonton Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "canadian-death-race",
+    "name": "Canadian Death Race",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "oslo-marathon",
+    "name": "Oslo Marathon",
+    "before": "possible_closed",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "fire-and-ice-ultra",
+    "name": "Fire + Ice Ultra",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "helsinki-half-marathon",
+    "name": "Helsinki Half Marathon",
+    "before": "possible_open",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "zegama-aizkorri",
+    "name": "Zegama-Aizkorri Mountain Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-23T01:25:54+00:00",
+    "id": "javelina-jundred",
+    "name": "Javelina Jundred",
+    "before": "possible_closed",
+    "after": "no_signal",
     "dates_changed": false
   }
 ]

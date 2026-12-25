@@ -326,5 +326,19 @@
     "race_date": "2027-06-20",
     "entry_open_date": "2026-12-01",
     "url": "https://manitobamarathon.mb.ca/marathon/half-marathon/"
+  },
+  {
+    "key": "soon:whistler-half-marathon:2027-01-01",
+    "at": "2026-12-25T01:22:04+00:00",
+    "type": "soon",
+    "id": "whistler-half-marathon",
+    "name": "Whistler Half Marathon",
+    "country": "Canada",
+    "distance": [
+      "Half marathon"
+    ],
+    "race_date": "2027-06-05",
+    "entry_open_date": "2027-01-01",
+    "url": "https://www.whistlerhalfmarathon.com/registration/"
   }
 ]

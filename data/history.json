@@ -1,30 +1,6 @@
 [
   {
     "at": "2026-10-15T05:11:55+00:00",
-    "id": "matsue-castle-marathon",
-    "name": "Matsue Castle Marathon",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
-    "id": "nagano-marathon",
-    "name": "Nagano Marathon",
-    "before": "possible_closed",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
-    "id": "niigata-city-marathon",
-    "name": "Niigata City Marathon",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
     "id": "beppu-oita-mainichi-marathon",
     "name": "Beppu-Oita Mainichi Marathon",
     "before": "possible_open",
@@ -3997,6 +3973,30 @@
     "name": "Javelina Jundred",
     "before": "no_signal",
     "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-25T01:21:20+00:00",
+    "id": "hokkaido-marathon",
+    "name": "Hokkaido Marathon",
+    "before": "possible_closed",
+    "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-25T01:21:20+00:00",
+    "id": "hanoi-heritage-marathon",
+    "name": "Standard Chartered Hanoi Marathon Heritage Race",
+    "before": "unknown",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-25T01:21:20+00:00",
+    "id": "uppsala-marathon",
+    "name": "Uppsala Marathon",
+    "before": "unknown",
+    "after": "no_signal",
     "dates_changed": false
   }
 ]

@@ -1,14 +1,6 @@
 [
   {
     "at": "2026-10-15T05:11:55+00:00",
-    "id": "beppu-oita-mainichi-marathon",
-    "name": "Beppu-Oita Mainichi Marathon",
-    "before": "possible_open",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
     "id": "lake-biwa-marathon",
     "name": "Lake Biwa Marathon",
     "before": "possible_closed",
@@ -3997,6 +3989,14 @@
     "name": "Uppsala Marathon",
     "before": "unknown",
     "after": "no_signal",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-26T01:13:00+00:00",
+    "id": "hanoi-heritage-marathon",
+    "name": "Standard Chartered Hanoi Marathon Heritage Race",
+    "before": "possible_open",
+    "after": "unknown",
     "dates_changed": false
   }
 ]

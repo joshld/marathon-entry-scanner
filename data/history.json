@@ -1,22 +1,6 @@
 [
   {
     "at": "2026-10-15T05:11:55+00:00",
-    "id": "lake-biwa-marathon",
-    "name": "Lake Biwa Marathon",
-    "before": "possible_closed",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
-    "id": "okinawa-marathon",
-    "name": "Okinawa Marathon",
-    "before": "possible_open",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T05:11:55+00:00",
     "id": "naha-marathon",
     "name": "Naha Marathon",
     "before": "conflicting_signals",
@@ -3997,6 +3981,22 @@
     "name": "Standard Chartered Hanoi Marathon Heritage Race",
     "before": "possible_open",
     "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-27T00:51:45+00:00",
+    "id": "brooklyn-half-marathon",
+    "name": "Brooklyn Half Marathon",
+    "before": "possible_closed",
+    "after": "conflicting_signals",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-27T00:51:45+00:00",
+    "id": "hanoi-heritage-marathon",
+    "name": "Standard Chartered Hanoi Marathon Heritage Race",
+    "before": "unknown",
+    "after": "possible_open",
     "dates_changed": false
   }
 ]

@@ -1,14 +1,6 @@
 [
   {
     "at": "2026-10-15T06:41:40+00:00",
-    "id": "big-sur-international-marathon",
-    "name": "Big Sur International Marathon",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:41:40+00:00",
     "id": "california-international-marathon",
     "name": "California International Marathon",
     "before": "no_signal",
@@ -3997,6 +3989,14 @@
     "name": "Javelina Jundred",
     "before": "no_signal",
     "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2026-12-31T01:43:36+00:00",
+    "id": "wellington",
+    "name": "Wellington Marathon",
+    "before": "possible_closed",
+    "after": "unknown",
     "dates_changed": false
   }
 ]

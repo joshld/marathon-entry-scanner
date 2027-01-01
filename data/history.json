@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-10-15T06:41:40+00:00",
-    "id": "california-international-marathon",
-    "name": "California International Marathon",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:41:40+00:00",
-    "id": "amazing-thailand-marathon",
-    "name": "Amazing Thailand Marathon Bangkok",
-    "before": "no_signal",
-    "after": "unknown",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:41:40+00:00",
-    "id": "hanoi-heritage-marathon",
-    "name": "Standard Chartered Hanoi Marathon Heritage Race",
-    "before": "unknown",
-    "after": "possible_open",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:59:43+00:00",
-    "id": "dublin-marathon",
-    "name": "Dublin Marathon",
-    "before": "possible_open",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:59:43+00:00",
-    "id": "big-sur-international-marathon",
-    "name": "Big Sur International Marathon",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
     "at": "2026-10-15T06:59:43+00:00",
     "id": "california-international-marathon",
     "name": "California International Marathon",
@@ -3996,6 +3956,46 @@
     "id": "wellington",
     "name": "Wellington Marathon",
     "before": "possible_closed",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-01T01:55:18+00:00",
+    "id": "sunshine-coast",
+    "name": "Sunshine Coast Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-01T01:55:18+00:00",
+    "id": "wellington",
+    "name": "Wellington Marathon",
+    "before": "unknown",
+    "after": "possible_closed",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-01T01:55:18+00:00",
+    "id": "berlin-marathon",
+    "name": "Berlin Marathon",
+    "before": "no_signal",
+    "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-01T01:55:18+00:00",
+    "id": "twin-cities-marathon",
+    "name": "Twin Cities Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-01T01:55:18+00:00",
+    "id": "taipei-marathon",
+    "name": "Taipei Marathon",
+    "before": "no_signal",
     "after": "unknown",
     "dates_changed": false
   }

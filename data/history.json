@@ -1,22 +1,6 @@
 [
   {
     "at": "2026-10-15T06:59:43+00:00",
-    "id": "california-international-marathon",
-    "name": "California International Marathon",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:59:43+00:00",
-    "id": "amazing-thailand-marathon",
-    "name": "Amazing Thailand Marathon Bangkok",
-    "before": "unknown",
-    "after": "no_signal",
-    "dates_changed": false
-  },
-  {
-    "at": "2026-10-15T06:59:43+00:00",
     "id": "hcmc-marathon",
     "name": "HCMC Marathon",
     "before": "possible_open",
@@ -3997,6 +3981,22 @@
     "name": "Taipei Marathon",
     "before": "no_signal",
     "after": "unknown",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-02T01:59:22+00:00",
+    "id": "detroit-free-press-marathon",
+    "name": "Detroit Free Press Marathon",
+    "before": "no_signal",
+    "after": "possible_open",
+    "dates_changed": false
+  },
+  {
+    "at": "2027-01-02T01:59:22+00:00",
+    "id": "taipei-marathon",
+    "name": "Taipei Marathon",
+    "before": "unknown",
+    "after": "no_signal",
     "dates_changed": false
   }
 ]
